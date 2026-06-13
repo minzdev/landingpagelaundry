@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getklin Laundry Express Ciomas Bogor</title>
+    <meta name="description"
+        content="Layanan laundry kilat profesional di Ciomas, Bogor. Cuci bersih, wangi, tepat waktu, dengan opsi antar jemput.">
+
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Getklin Laundry Express Ciomas Bogor">
+    <meta property="og:description"
+        content="Layanan laundry kilat profesional di Ciomas, Bogor. Cuci bersih, wangi, tepat waktu, dengan opsi antar jemput.">
+    <meta property="og:image" content="">
+    <meta property="og:url" content="">
+    <meta property="og:type" content="website">
+
+    <!-- Styles and Scripts -->
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar" id="navbar">
+            <a href="#beranda" class="navbar__brand">Getklin Laundry Express</a>
+
+            <button class="navbar__hamburger" id="hamburgerBtn" aria-label="Buka menu navigasi" aria-expanded="false"
+                aria-controls="navMenu">
+                <span class="navbar__hamburger-bar"></span>
+                <span class="navbar__hamburger-bar"></span>
+                <span class="navbar__hamburger-bar"></span>
+            </button>
+
+            <ul class="navbar__menu" id="navMenu" role="list">
+                <li><a href="#beranda" class="navbar__link">Beranda</a></li>
+                <li><a href="#layanan" class="navbar__link">Layanan</a></li>
+                <li><a href="#harga" class="navbar__link">Harga</a></li>
+                <li><a href="#keunggulan" class="navbar__link">Keunggulan</a></li>
+                <li><a href="#testimoni" class="navbar__link">Testimoni</a></li>
+                <li><a href="#kontak" class="navbar__link">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="beranda" class="hero">
+            <div class="hero__container">
+                <h1 class="hero__title">Getklin Laundry Express</h1>
+                <p class="hero__tagline">Laundry bersih, wangi, dan tepat waktu — siap antar jemput ke rumah Anda</p>
+                <div class="hero__rating" aria-label="Rating 4.6 dari 5 bintang berdasarkan 71 ulasan">
+                    <span class="hero__rating-stars" aria-hidden="true">⭐</span>
+                    <span class="hero__rating-score">4.6/5</span>
+                    <span class="hero__rating-count">(71 ulasan)</span>
+                </div>
+                <a href="https://wa.me/6282112997172" target="_blank" rel="noopener noreferrer" class="hero__cta"
+                    aria-label="Hubungi Getklin Laundry Express via WhatsApp">
+                    Hubungi Kami via WhatsApp
+                </a>
+            </div>
+        </section>
+
+        <section id="layanan" class="services">
+            <div class="services__container">
+                <h2 class="services__heading">Layanan Kami</h2>
+                <div class="services__grid">
+                    <div class="services__card">
+                        <span class="services__card-icon" aria-hidden="true">👔</span>
+                        <h3 class="services__card-title">Cuci Lipat</h3>
+                        <p class="services__card-desc">Cucian bersih dilipat rapi, siap disimpan</p>
+                    </div>
+                    <div class="services__card">
+                        <span class="services__card-icon" aria-hidden="true">🧺</span>
+                        <h3 class="services__card-title">Cuci Setrika</h3>
+                        <p class="services__card-desc">Cucian dicuci bersih dan disetrika hingga halus</p>
+                    </div>
+                    <div class="services__card">
+                        <span class="services__card-icon" aria-hidden="true">⚡</span>
+                        <h3 class="services__card-title">Cuci Express</h3>
+                        <p class="services__card-desc">Selesai lebih cepat, ideal untuk kebutuhan mendesak</p>
+                    </div>
+                    <div class="services__card">
+                        <span class="services__card-icon" aria-hidden="true">🛵</span>
+                        <h3 class="services__card-title">Antar Jemput</h3>
+                        <p class="services__card-desc">Layanan jemput dan antar pakaian ke lokasi Anda</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="harga" class="pricing">
+            <div class="pricing__container">
+                <h2 class="pricing__heading">Katalog Harga</h2>
+                <p class="pricing__subheading">Harga transparan, tidak ada biaya tersembunyi</p>
+                <div class="pricing__grid">
+
+                    <!-- Cuci Lipat -->
+                    <div class="pricing__card">
+                        <div class="pricing__card-header">
+                            <span class="pricing__card-icon" aria-hidden="true">👔</span>
+                            <h3 class="pricing__card-title">Cuci Lipat</h3>
+                        </div>
+                        <ul class="pricing__list">
+                            <li class="pricing__item">
+                                <span class="pricing__item-label">Reguler (3–4 hari)</span>
+                                <span class="pricing__item-price">Rp 7.000<small>/kg</small></span>
+                            </li>
+                            <li class="pricing__item">
+                                <span class="pricing__item-label">Minimal order</span>
+                                <span class="pricing__item-price">3 kg</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Cuci Setrika -->
+                    <div class="pricing__card">
+                        <div class="pricing__card-header">
+                            <span class="pricing__card-icon" aria-hidden="true">🧺</span>
+                            <h3 class="pricing__card-title">Cuci Setrika</h3>
+                        </div>
+                        <ul class="pricing__list">
+                            <li class="pricing__item">
+                                <span class="pricing__item-label">Reguler (3–4 hari)</span>
+                                <span class="pricing__item-price">Rp 10.000<small>/kg</small></span>
+                            </li>
+                            <li class="pricing__item">
+                                <span class="pricing__item-label">Minimal order</span>
+                                <span class="pricing__item-price">3 kg</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Cuci Express -->
+                    <div class="pricing__card pricing__card--featured">
+                        <div class="pricing__card-badge">Populer</div>
+                        <div class="pricing__card-header">
+                            <span class="pricing__card-icon" aria-hidden="true">⚡</span>
+                            <h3 class="pricing__card-title">Cuci Express</h3>
+                        </div>
+                        <ul class="pricing__list">
+                            <li class="pricing__item">
+                                <span class="pricing__item-label">Cuci Lipat Express (1 hari)</span>
+                                <span class="pricing__item-price">Rp 12.000<small>/kg</small></span>
+                            </li>
+                            <li class="pricing__item">
+                                <span class="pricing__item-label">Cuci Setrika Express (1 hari)</span>
+                                <span class="pricing__item-price">Rp 15.000<small>/kg</small></span>
+                            </li>
+                            <li class="pricing__item">
+                                <span class="pricing__item-label">Minimal order</span>
+                                <span class="pricing__item-price">3 kg</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Satuan & Khusus -->
+                    <div class="pricing__card">
+                        <div class="pricing__card-header">
+                            <span class="pricing__card-icon" aria-hidden="true">🧥</span>
+                            <h3 class="pricing__card-title">Satuan & Khusus</h3>
+                        </div>
+                        <ul class="pricing__list">
+                            <li class="pricing__item">
+                                <span class="pricing__item-label">Sepatu (per pasang)</span>
+                                <span class="pricing__item-price">Rp 20.000</span>
+                            </li>
+                            <li class="pricing__item">
+                                <span class="pricing__item-label">Selimut / Bed cover</span>
+                                <span class="pricing__item-price">Rp 25.000</span>
+                            </li>
+                            <li class="pricing__item">
+                                <span class="pricing__item-label">Jaket / Sweater</span>
+                                <span class="pricing__item-price">Rp 15.000</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+                <p class="pricing__note">
+                    💡 Harga antar jemput gratis untuk order minimal 5 kg dalam radius 3 km.
+                    Hubungi kami untuk info promo terbaru.
+                </p>
+                <a href="https://wa.me/6282112997172?text=Halo%20Getklin%2C%20saya%20ingin%20tanya%20harga%20layanan%20laundry"
+                    target="_blank" rel="noopener noreferrer" class="pricing__cta"
+                    aria-label="Tanya harga via WhatsApp">
+                    Tanya Harga via WhatsApp
+                </a>
+            </div>
+        </section>
+
+        <section id="keunggulan" class="highlights">
+            <div class="highlights__container">
+                <h2 class="highlights__heading">Kenapa Pilih Getklin?</h2>
+                <div class="highlights__grid">
+                    <div class="highlights__card">
+                        <span class="highlights__card-icon" aria-hidden="true">✨</span>
+                        <h3 class="highlights__card-title">Bersih &amp; Wangi</h3>
+                        <p class="highlights__card-desc">Pakaian Anda dicuci bersih sempurna dan berbau wangi segar</p>
+                    </div>
+                    <div class="highlights__card">
+                        <span class="highlights__card-icon" aria-hidden="true">⏰</span>
+                        <h3 class="highlights__card-title">Tepat Waktu</h3>
+                        <p class="highlights__card-desc">Pesanan selesai sesuai jadwal, tidak ada keterlambatan</p>
+                    </div>
+                    <div class="highlights__card">
+                        <span class="highlights__card-icon" aria-hidden="true">🛵</span>
+                        <h3 class="highlights__card-title">Antar Jemput</h3>
+                        <p class="highlights__card-desc">Kami jemput dan antar pakaian langsung ke pintu Anda</p>
+                    </div>
+                    <div class="highlights__card">
+                        <span class="highlights__card-icon" aria-hidden="true">🎁</span>
+                        <h3 class="highlights__card-title">Promo Menarik</h3>
+                        <p class="highlights__card-desc">Nikmati harga spesial dan promo menarik untuk pelanggan setia
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimoni" class="testimonials">
+            <div class="testimonials__container">
+                <div class="testimonials__header">
+                    <h2 class="testimonials__heading">Apa Kata Pelanggan Kami</h2>
+                    <div class="testimonials__rating"
+                        aria-label="Rating keseluruhan 4.6 dari 5 bintang berdasarkan 71 ulasan">
+                        <span class="testimonials__rating-stars" aria-hidden="true">★★★★★</span>
+                        <span class="testimonials__rating-score">4.6/5</span>
+                        <span class="testimonials__rating-count">dari 71 ulasan</span>
+                    </div>
+                </div>
+
+                <div class="testimonials__grid">
+                    <!-- Card 1 -->
+                    <article class="testimonials__card">
+                        <div class="testimonials__avatar" aria-hidden="true">S</div>
+                        <div class="testimonials__content">
+                            <p class="testimonials__text">"Laundry paling recommended di Ciomas! Baju wangi, rapi, dan
+                                tepat waktu. Udah langganan berbulan-bulan, ga pernah kecewa."</p>
+                            <footer class="testimonials__footer">
+                                <span class="testimonials__stars" aria-label="5 dari 5 bintang" role="img">★★★★★</span>
+                                <span class="testimonials__name">Siti R.</span>
+                            </footer>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="testimonials__card">
+                        <div class="testimonials__avatar" aria-hidden="true">A</div>
+                        <div class="testimonials__content">
+                            <p class="testimonials__text">"Layanan antar jemputnya sangat membantu. Tinggal WA, pakaian
+                                langsung dijemput dan diantar balik bersih. Highly recommended!"</p>
+                            <footer class="testimonials__footer">
+                                <span class="testimonials__stars" aria-label="5 dari 5 bintang" role="img">★★★★★</span>
+                                <span class="testimonials__name">Ahmad F.</span>
+                            </footer>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="testimonials__card">
+                        <div class="testimonials__avatar" aria-hidden="true">D</div>
+                        <div class="testimonials__content">
+                            <p class="testimonials__text">"Harga terjangkau, hasil cucian memuaskan. Cuci express
+                                selesai tepat waktu sesuai janji. Terima kasih Getklin!"</p>
+                            <footer class="testimonials__footer">
+                                <span class="testimonials__stars" aria-label="4 dari 5 bintang" role="img">★★★★☆</span>
+                                <span class="testimonials__name">Dewi S.</span>
+                            </footer>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak" class="contact">
+            <div class="contact__container">
+                <h2 class="contact__heading">Hubungi Kami</h2>
+                <div class="contact__grid">
+                    <div class="contact__info">
+                        <ul class="contact__list">
+                            <li class="contact__item">
+                                <span class="contact__item-icon" aria-hidden="true">📍</span>
+                                <span class="contact__item-text">Jl. Raya Taman Pagelaran, Padasuka, Kec. Ciomas,
+                                    Kabupaten Bogor, Jawa Barat 16610</span>
+                            </li>
+                            <li class="contact__item">
+                                <span class="contact__item-icon" aria-hidden="true">📞</span>
+                                <a href="tel:+6282112997172" class="contact__link">0821-1299-7172</a>
+                            </li>
+                            <li class="contact__item">
+                                <span class="contact__item-icon" aria-hidden="true">🕗</span>
+                                <span class="contact__item-text">Buka hingga pukul 20.00</span>
+                            </li>
+                            <li class="contact__item">
+                                <span class="contact__item-icon" aria-hidden="true">🛵</span>
+                                <span class="contact__item-text">Ciomas dan sekitarnya</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="contact__map">
+                        <iframe
+                            src="https://maps.google.com/maps?q=Jl.+Raya+Taman+Pagelaran+Padasuka+Ciomas+Bogor&output=embed"
+                            width="100%" height="100%" style="min-height:280px;border:0" allowfullscreen loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Lokasi Getklin Laundry Express di Google Maps">Peta tidak dapat dimuat. Lihat lokasi
+                            di <a href="https://maps.google.com/maps?q=Jl.+Raya+Taman+Pagelaran+Padasuka+Ciomas+Bogor"
+                                target="_blank">Google Maps</a></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__brand">
+                <span class="footer__brand-name">Getklin Laundry Express</span>
+                <span class="footer__brand-category">Layanan Binatu</span>
+            </div>
+            <nav class="footer__links" aria-label="Tautan cepat footer">
+                <a href="#beranda" class="footer__link">Beranda</a>
+                <a href="#layanan" class="footer__link">Layanan</a>
+                <a href="#harga" class="footer__link">Harga</a>
+                <a href="#keunggulan" class="footer__link">Keunggulan</a>
+                <a href="#testimoni" class="footer__link">Testimoni</a>
+                <a href="#kontak" class="footer__link">Kontak</a>
+            </nav>
+        </div>
+        <p class="footer__copy">© 2025 Getklin Laundry Express</p>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6282112997172?text=Halo%20Getklin%2C%20saya%20ingin%20bertanya%20tentang%20layanan%20laundry"
+        target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Hubungi kami via WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="white"
+            aria-hidden="true">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+        </svg>
+    </a>
+</body>
+
+</html>
